@@ -1,0 +1,24 @@
+# YouTube Video Uploader - Python Dependencies
+# 
+# Install these dependencies using:
+# pip install -r requirements.txt
+
+# Google API Client Libraries
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+google-auth-httplib2>=0.2.0
+
+# Google Gemini AI (for content generation)
+google-generativeai>=0.3.0
+
+# Video processing for frame extraction
+opencv-python>=4.8.0
+
+# Additional dependencies that may be required
+requests>=2.25.0
+urllib3>=1.26.0
+
+# Optional: For enhanced video metadata extraction (if needed in future)
+# python-magic>=0.4.27
+# ffmpeg-python>=0.2.0
